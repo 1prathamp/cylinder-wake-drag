@@ -1,0 +1,6 @@
+survey,lab_way,edge_way,in_report
+pitot x/D = 8,0.753,0.977,0.75
+pitot x/D = 12,0.837,1.114,0.84
+pitot x/D = 16,0.899,1.237,0.9
+hot film smooth,0.086,0.319,0.092
+hot film rough,0.082,0.218,0.084
